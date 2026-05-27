@@ -1,0 +1,14 @@
+[
+  {
+    "prompt": "I run a successful 5-person web design agency, but I feel like I'm trading time for money. I can't take a vacation without things stopping. How can I transition this into a more scalable business?",
+    "expected": "The response should diagnose the problem as selling labor instead of assets and being stuck as a 'lifestyle' business. It must introduce the Product Ecosystem framework (Gift, P4P, Core, P4C) and provide specific, actionable steps to productize the agency's services."
+  },
+  {
+    "prompt": "I'm a highly skilled management consultant, but no one really knows who I am outside of my current clients. I feel like a best-kept secret and it's hard to justify raising my rates.",
+    "expected": "The response must identify the user as a 'best-kept secret' and recommend the Key Person of Influence (KPI) 5 Ps framework. It should specifically address the need for 'Profile' and 'Publishing' to build authority, possibly mentioning the 7-11-4 methodology."
+  },
+  {
+    "prompt": "We hit $2M in revenue with a team of 15, but everything feels chaotic right now. The systems that got us here are breaking, and I'm overwhelmed trying to manage everyone directly.",
+    "expected": "The response must recognize this exact scenario as 'Crossing the Desert' (the growth trap between 12-30 people). It should advise on transitioning from a founder-led lifestyle business to a systems-driven performance business, emphasizing the need for processes, middle management, and the 5 As framework."
+  }
+]
